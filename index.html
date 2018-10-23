@@ -1,1 +1,239 @@
-Hello world
+<!DOCTYPE html>
+<html>
+
+<head>
+	<meta charset="utf-8">
+	<link rel="stylesheet" type="text/css" href="styles.css">
+	<link href="https://fonts.googleapis.com/css?family=Roboto|Montserrat:800|Open+Sans|Yellowtail" rel="stylesheet">
+	<link href="https://use.fontawesome.com/releases/v5.0.6/css/all.css" rel="stylesheet">
+	<title>A Website</title>
+	<style>
+::-webkit-scrollbar {
+	display: none;
+}
+*::selection {
+	background: rgba(204, 204, 204, 0.5);
+}
+body {
+	margin: 0;
+	background: ;
+}
+@keyframes title {
+    0%, 100% {
+		text-shadow: 2px 2px #f765b8,2px -2px #f765b8,-2px 2px #f765b8,-2px -2px #f765b8;
+	}
+	25% {
+		text-shadow: 2px 2px #00ff2b,2px -2px #00ff2b,-2px 2px #00ff2b,-2px -2px #00ff2b;
+	}
+	50% {
+		text-shadow: 2px 2px #27fdf5,2px -2px #27fdf5,-2px 2px #27fdf5,-2px -2px #27fdf5;
+	}
+	75% {
+		text-shadow: 2px 2px #ffe700,2px -2px #ffe700,-2px 2px #ffe700,-2px -2px #ffe700;
+	}
+}
+@keyframes test {
+	text-shadow: 0px 0px #151515,0px 0px #151515;
+}
+/*/
+.container {
+	width: 80%;
+	margin: 0 auto;
+	border-bottom: 1px rgba(204, 204, 204, 0.6) solid;
+}
+nav ul {
+	margin: 0;
+	padding: 0;
+	text-align: center;
+	list-style: none;
+}
+
+nav li {
+	display: inline;
+}
+
+nav a {
+	display: inline-block;
+	color: #0fcbe3;
+	text-decoration: none;
+	font-size: 15px;
+	text-transform: lowercase;
+	margin: 20px 10px;
+	transition: color 1s;
+}
+
+.title {
+	float: left;
+	color: rgb(24, 211, 245);
+	text-decoration: none;
+	font-size: 15px;
+	text-transform: uppercase;
+	margin: 20px 0;
+	transition: color 0.5s;
+}
+
+nav a:hover,
+.title:hover {
+	color: rgba(24, 211, 245, 0.6);
+}
+/*/
+
+.section {
+	width: 100%;
+	margin: 0;
+}
+
+/*//// S E C T I O N   O N E ////*/
+
+.section.one {
+	height: 100vh;
+	background: url('https://78.media.tumblr.com/tumblr_luqb7i868x1qzbl1no1_1280.gif');
+    background-position: center;
+}
+
+@keyframes header {
+	0% {
+		transform: translate(-50%, -40%);
+		opacity: 0;
+	}
+
+	100% {
+		transform: translate(-50%, -50%);
+		opacity: 1;
+	}
+}
+
+.section.one .container {
+    animation: header 1s .75s forwards;
+	position: relative;
+	float: left;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%, -50%);
+	text-align: center;
+	opacity: 0;
+}
+.section.one .prefix {
+	color: #fff;
+	font-family: Yellowtail, sans-serif;
+	font-size: 50px;
+	margin-left: 10px;
+	text-transform: lowercase;
+	text-decoration: none;
+}
+.section.one .title {
+	color: #fff;
+	font-family: Montserrat, sans-serif;
+	font-size: 50px;
+	margin-left: 10px;
+	letter-spacing: 10px;
+	text-transform: uppercase;
+	text-decoration: none;
+	/text-shadow: 3px 3px #151515;
+	text-shadow: 1px 1px rgba(21, 21, 21, 0),1px -1px rgba(21, 21, 21, 0),-1px 1px rgba(21, 21, 21, 0),-1px -1px rgba(21, 21, 21, 0);
+}
+.section.one .title:hover {
+	/*/color: #151515;
+	text-shadow: 3px 3px #26AFBE;/*/
+	animation: title 1s infinite;
+}
+
+/*//// S O C I A L   N A V ////*/
+
+.socialnav {
+	margin-top: 50px;
+}
+.socialnav ul {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+.socialnav ul li {
+	display: inline;
+}
+.socialnav ul li a {
+	display: inline-block;
+	margin: 0 25px;
+	color: #fff;
+	font-size: 20px;
+	text-decoration: none;
+	transition: color .1s, background .5s;
+}
+.facebook {
+	text-shadow: 2px 2px #3B5998;
+}
+.twitter {
+	text-shadow: 2px 2px #1DA1F2;
+}
+.instagram {
+	text-shadow: 2px 2px #C32AA3;
+}
+.youtube {
+	text-shadow: 2px 2px #FF0000;
+}
+.socialnav ul li a:hover{
+	text-shadow: 2px 2px #fff;
+}
+.facebook:hover {
+	/*/
+	background: #3b5998;
+	border-color: #3b5998;/*/
+	color: #3B5998;
+}
+.twitter:hover {
+	/*/
+	background: #00ACED;
+	border-color: #00ACED;/*/
+	color: #1DA1F2;
+}
+.instagram:hover {
+	/*/
+	background: #458eff;
+	border-color: #458eff;/*/
+	color: #C32AA3;
+}
+.youtube:hover {
+	/*/
+	background: #cd201f;
+	border-color: #cd201f;/*/
+	color: #FF0000;
+}
+	</style>
+</head>
+
+<body>
+	<!--
+	<header>
+		<div class="container">
+		
+			<a class="title" href="#">My Name</a>
+			
+			<nav>
+				<ul>
+					<li><a href="#">about.</a></li>
+					<li><a href="#">Button2</a></li>
+					<li><a href="#">Button3</a></li>
+				</ul>
+			</nav>
+		</div>
+	</header>
+	-->
+
+	<div class="section one">
+		<div class="container">
+			<div class="prefix">i am</div>
+			<a class="title" href="#">Lucas Sotelo</a>
+			<div class="socialnav">
+				<ul>
+					<li><a class="facebook" href="https://www.facebook.com/#" target="_blank"><i class="fab fa-facebook-f fa-fw fa-lg"></i></a></li>
+					<li><a class="twitter" href="https://www.twitter.com/#" target="_blank"><i class="fab fa-twitter fa-fw fa-lg"></i></a></li>
+					<li><a class="instagram" href="https://www.instagram.com/#" target="_blank"><i class="fab fa-instagram fa-fw fa-lg"></i></a></li>
+					<li><a class="youtube" href="https://www.youtube.com/#" target="_blank"><i class="fab fa-youtube fa-fw fa-lg"></i></a></li>
+				</ul>
+			</div>
+		</div>
+	</div>
+</body>
+
+</html>
+
