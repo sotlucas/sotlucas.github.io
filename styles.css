@@ -77,13 +77,12 @@ nav a:hover,
 /*//// S E C T I O N   O N E ////*/
 
 #one {
-	background: url('https://78.media.tumblr.com/tumblr_luqb7i868x1qzbl1no1_1280.gif');
+    background: url('https://78.media.tumblr.com/tumblr_luqb7i868x1qzbl1no1_1280.gif');
     background-position: center;
 }
 
 #two {
     background-color: #555;
-	/background: url('https://78.media.tumblr.com/tumblr_luqb7i868x1qzbl1no1_1280.gif');
     background-position: center;
 }
 
