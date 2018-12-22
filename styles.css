@@ -71,13 +71,19 @@ nav a:hover,
 .section {
 	width: 100%;
 	margin: 0;
+	height: 100vh;
 }
 
 /*//// S E C T I O N   O N E ////*/
 
-.section.one {
-	height: 100vh;
+#one {
 	background: url('https://78.media.tumblr.com/tumblr_luqb7i868x1qzbl1no1_1280.gif');
+    background-position: center;
+}
+
+#two {
+    background-color: #555;
+	/background: url('https://78.media.tumblr.com/tumblr_luqb7i868x1qzbl1no1_1280.gif');
     background-position: center;
 }
 
@@ -93,7 +99,7 @@ nav a:hover,
 	}
 }
 
-.section.one .container {
+#one .container {
     animation: header 1s .75s forwards;
 	position: relative;
 	float: left;
@@ -103,7 +109,7 @@ nav a:hover,
 	text-align: center;
 	opacity: 0;
 }
-.section.one .prefix {
+#one .prefix {
 	color: #fff;
 	font-family: Yellowtail, sans-serif;
 	font-size: 50px;
@@ -111,7 +117,7 @@ nav a:hover,
 	text-transform: lowercase;
 	text-decoration: none;
 }
-.section.one .title {
+#one .title {
 	color: #fff;
 	font-family: Montserrat, sans-serif;
 	font-size: 50px;
@@ -123,7 +129,7 @@ nav a:hover,
 	text-shadow: 1px 1px rgba(21, 21, 21, 0),1px -1px rgba(21, 21, 21, 0),
                 -1px 1px rgba(21, 21, 21, 0),-1px -1px rgba(21, 21, 21, 0);
 }
-.section.one .title:hover {
+#one .title:hover {
 	/*/color: #151515;
 	text-shadow: 3px 3px #26AFBE;/*/
 	animation: title 1s infinite;
@@ -189,3 +195,27 @@ nav a:hover,
 	border-color: #cd201f;/*/
 	color: #FF0000;
 }
+
+/* ********
+ * Flecha 
+ * ********/
+@keyframes mover_flecha {
+    0%   {top: 100px;}
+    50%  {top: 110px;}
+    100% {top: 100px;}
+}
+.flecha {
+    position: relative;
+    top: 100px;
+    display: inline-block;
+    color: #fff;
+    cursor: pointer;
+    animation: mover_flecha 2s infinite;
+}
+.flecha:hover {
+    animation-play-state: paused;
+}
+
+
+
+
