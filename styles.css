@@ -41,6 +41,30 @@ canvas {
     padding: 0;
 }
 
+#menu {
+    position: fixed;
+    right: 0;
+}
+#menu ul {
+    margin: 0;
+    margin-right: 10px;
+    padding: 0;
+}
+#menu ul li {
+    display: inline-block;
+    padding: 20px;
+}
+#menu ul li a {
+    font-family: Montserrat;
+    font-size: 15px;
+    color: #fff;
+    text-decoration: none;
+}
+#menu ul li a:hover {
+    color: #44A1A0;
+    text-decoration: none;
+}
+
 /*/ SECTION ONE /*/
 
 #one {
@@ -48,9 +72,7 @@ canvas {
 }
 
 #two {
-	/background: url('https://78.media.tumblr.com/tumblr_luqb7i868x1qzbl1no1_1280.gif');
-    background: #ccc;
-    background-position: center;
+    /**/
 }
 
 @keyframes header {
@@ -99,6 +121,24 @@ canvas {
 	animation: title 1s infinite;
 }
 
+.titulo {
+    font-family: Montserrat, sans;
+    font-size: 100px;
+}
+.titulo::before {
+    content: '';
+    width: 100px; height: 100px;
+    background: #fff;
+}
+#two .titulo {
+    color: #E8C547;
+    border-bottom: 5px #E8C547 solid;
+}
+#three .titulo {
+    color: #5C80BC;
+    border-bottom: 5px #5C80BC solid;
+}
+
 /*/ SOCIAL NAV /*/
 
 .socialnav {
@@ -141,6 +181,10 @@ canvas {
 .linkedin {
 	text-shadow: 2px 2px #4C6EF5;
 }
+.email {
+	text-shadow: 2px 2px #AE3EC9;
+}
+
 .socialnav ul li a:hover{
 	text-shadow: 2px 2px #fff;
 }
@@ -164,6 +208,9 @@ canvas {
 }
 .linkedin:hover {
 	color: #4C6EF5;
+}
+.email:hover {
+	color: #AE3EC9;
 }
 
 /*/ FLECHA /*/
