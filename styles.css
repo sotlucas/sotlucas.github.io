@@ -4,9 +4,17 @@
 *::selection {
 	background: rgba(204, 204, 204, 0.5);
 }
+html {
+    scroll-behavior: smooth; /* Not fully supported */
+}
 body {
 	margin: 0;
-	background: ;
+}
+canvas {
+    background: #151515;
+    width: 100%; height: 100%;
+    position: fixed;
+    z-index: -1;
 }
 @keyframes title {
     0%, 100% {
@@ -25,64 +33,23 @@ body {
 @keyframes test {
 	text-shadow: 0px 0px #151515,0px 0px #151515;
 }
-/*/
-.container {
-	width: 80%;
-	margin: 0 auto;
-	border-bottom: 1px rgba(204, 204, 204, 0.6) solid;
-}
-nav ul {
-	margin: 0;
-	padding: 0;
-	text-align: center;
-	list-style: none;
-}
-
-nav li {
-	display: inline;
-}
-
-nav a {
-	display: inline-block;
-	color: #0fcbe3;
-	text-decoration: none;
-	font-size: 15px;
-	text-transform: lowercase;
-	margin: 20px 10px;
-	transition: color 1s;
-}
-
-.title {
-	float: left;
-	color: rgb(24, 211, 245);
-	text-decoration: none;
-	font-size: 15px;
-	text-transform: uppercase;
-	margin: 20px 0;
-	transition: color 0.5s;
-}
-
-nav a:hover,
-.title:hover {
-	color: rgba(24, 211, 245, 0.6);
-}
-/*/
 
 .section {
+	height: 100vh;
 	width: 100%;
 	margin: 0;
-	height: 100vh;
+    padding: 0;
 }
 
-/*//// S E C T I O N   O N E ////*/
+/*/ SECTION ONE /*/
 
 #one {
-    background: url('https://78.media.tumblr.com/tumblr_luqb7i868x1qzbl1no1_1280.gif');
-    background-position: center;
+    /**/
 }
 
 #two {
-    background-color: #555;
+	/background: url('https://78.media.tumblr.com/tumblr_luqb7i868x1qzbl1no1_1280.gif');
+    background: #ccc;
     background-position: center;
 }
 
@@ -129,12 +96,10 @@ nav a:hover,
                 -1px 1px rgba(21, 21, 21, 0),-1px -1px rgba(21, 21, 21, 0);
 }
 #one .title:hover {
-	/*/color: #151515;
-	text-shadow: 3px 3px #26AFBE;/*/
 	animation: title 1s infinite;
 }
 
-/*//// S O C I A L   N A V ////*/
+/*/ SOCIAL NAV /*/
 
 .socialnav {
 	margin-top: 50px;
@@ -167,37 +132,41 @@ nav a:hover,
 .youtube {
 	text-shadow: 2px 2px #FF0000;
 }
+.codepen {
+	text-shadow: 2px 2px #495057;
+}
+.github {
+	text-shadow: 2px 2px #333;
+}
+.linkedin {
+	text-shadow: 2px 2px #4C6EF5;
+}
 .socialnav ul li a:hover{
 	text-shadow: 2px 2px #fff;
 }
 .facebook:hover {
-	/*/
-	background: #3b5998;
-	border-color: #3b5998;/*/
 	color: #3B5998;
 }
 .twitter:hover {
-	/*/
-	background: #00ACED;
-	border-color: #00ACED;/*/
 	color: #1DA1F2;
 }
 .instagram:hover {
-	/*/
-	background: #458eff;
-	border-color: #458eff;/*/
 	color: #C32AA3;
 }
 .youtube:hover {
-	/*/
-	background: #cd201f;
-	border-color: #cd201f;/*/
 	color: #FF0000;
 }
+.codepen:hover {
+	color: #495057;
+}
+.github:hover {
+	color: #333;
+}
+.linkedin:hover {
+	color: #4C6EF5;
+}
 
-/* ********
- * Flecha 
- * ********/
+/*/ FLECHA /*/
 @keyframes mover_flecha {
     0%   {top: 100px;}
     50%  {top: 110px;}
@@ -207,14 +176,13 @@ nav a:hover,
     position: relative;
     top: 100px;
     display: inline-block;
-    color: #fff;
     cursor: pointer;
     animation: mover_flecha 2s infinite;
+}
+.flecha a {
+    color: #fff;
 }
 .flecha:hover {
     animation-play-state: paused;
 }
-
-
-
 
