@@ -36,9 +36,18 @@ canvas {
 
 .section {
 	height: 100vh;
-	width: 100%;
 	margin: 0;
     padding: 0;
+}
+
+.coming-soon {
+    position: relative;
+    top: 50%;
+    text-align: center;
+    color: #fff;
+    font-family: Yellowtail, sans-serif;
+    font-size: 50px;
+    transform: translate(0, -50%);
 }
 
 #menu {
@@ -71,7 +80,7 @@ canvas {
     /**/
 }
 
-#two {
+#about {
     /**/
 }
 
@@ -87,17 +96,16 @@ canvas {
 	}
 }
 
-#one .container {
-    animation: header 1s .75s forwards;
+#home .container {
+    animation: header 1s .50s forwards;
 	position: relative;
-	float: left;
 	top: 50%;
 	left: 50%;
 	transform: translate(-50%, -50%);
 	text-align: center;
 	opacity: 0;
 }
-#one .prefix {
+#home .prefix {
 	color: #fff;
 	font-family: Yellowtail, sans-serif;
 	font-size: 50px;
@@ -105,7 +113,7 @@ canvas {
 	text-transform: lowercase;
 	text-decoration: none;
 }
-#one .title {
+#home .title {
 	color: #fff;
 	font-family: Montserrat, sans-serif;
 	font-size: 50px;
@@ -117,24 +125,24 @@ canvas {
 	text-shadow: 1px 1px rgba(21, 21, 21, 0),1px -1px rgba(21, 21, 21, 0),
                 -1px 1px rgba(21, 21, 21, 0),-1px -1px rgba(21, 21, 21, 0);
 }
-#one .title:hover {
+#home .title:hover {
 	animation: title 1s infinite;
 }
 
 .titulo {
     font-family: Montserrat, sans;
-    font-size: 100px;
+    font-size: 80px;
 }
 .titulo::before {
     content: '';
     width: 100px; height: 100px;
     background: #fff;
 }
-#two .titulo {
+#about .titulo {
     color: #E8C547;
     border-bottom: 5px #E8C547 solid;
 }
-#three .titulo {
+#projects .titulo {
     color: #5C80BC;
     border-bottom: 5px #5C80BC solid;
 }
