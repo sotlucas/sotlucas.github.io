@@ -78,6 +78,17 @@ function onMouseEvent(evt) {
 
 document.addEventListener('mousemove', onMouseEvent);
 
+function resizeCanvas() {
+    var imgData = ctx.getImageData(0,0, canvas.width, canvas.height);
+    WIDTH = window.innerWidth;
+    HEIGHT = window.innerHeight;
+    canvas.width = WIDTH;
+    canvas.height = HEIGHT;
+    ctx.putImageData(imgData, 0, 0);
+}
+
+window.addEventListener('resize', resizeCanvas);
+document.addEventListener('orientationchange', resizeCanvas);
 
 // TODO: Make this better
 function togglePause(evt) {
@@ -95,10 +106,8 @@ function init() {
     console.log("New game started");
     let canvas = document.getElementById('canvas');
     ctx = canvas.getContext('2d');
-    WIDTH = window.innerWidth;
-    HEIGHT = window.innerHeight;
-    canvas.width = WIDTH;
-    canvas.height = HEIGHT;
+    resizeCanvas();
+
     x = WIDTH / 2;
     y = HEIGHT / 2;
 

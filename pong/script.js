@@ -1,9 +1,21 @@
+let maxScore = 10;
 let ballColor = "#FFFFFF";
 let backColor = "#38618C";
 let paddleColor = "#FFFFFF";
 let textColor = "rgba(255,255,255,0.2)";
 let middleColor = "rgba(255,255,255,0.2)";
 let ballr = 10;
+
+function winScreen(player) {
+    ctx.fillStyle = backColor;
+    clear();
+    // Setting text
+    ctx.fillStyle = textColor;
+    ctx.font = "100px sans-serif";
+    let txt = "Ganó el jugador " + player + "!";
+    txtWidth = ctx.measureText(txt).width;
+    text((WIDTH / 2) - (txtWidth / 2), (HEIGHT / 2), txt);
+}
 
 function draw() {
     // Elements
@@ -41,6 +53,15 @@ function draw() {
     }
 
     if (!paused) {
+        // Win screen
+        if (scoreP1 >= maxScore) {
+            gameOver = true;
+            winScreen("1");
+        } else if (scoreP2 >= maxScore) {
+            gameOver = true;
+            winScreen("2");
+        }
+
         // Bouncing mechanics
 
         if (y + dy + ballr > HEIGHT || y + dy - ballr < 0)
