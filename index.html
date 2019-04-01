@@ -15,39 +15,41 @@
 </head>
 
 <body>
-  <!--<canvas id="canvas"></canvas>-->
-  <div id="home" class="slideswitch"></div>
-  <div id="about" class="slideswitch"></div>
-  <div id="projects" class="slideswitch"></div>
-
-
   <div class="menu-icon"><i class="fas fa-fw fa-bars"></i></div>
   <nav class="menu">
     <a href="#home">home</a>
     <a href="#about">about</a>
     <a href="#projects">projects</a>
   </nav>
-  <ul class="socialnav">
-    <li><a class="codepen" href="https://www.codepen.io/sotlucas" target="_blank"><i class="fab fa-codepen fa-fw fa-lg"></i></a></li>
-    <li><a class="github" href="https://www.github.com/sotlucas" target="_blank"><i class="fab fa-github fa-fw fa-lg"></i></a></li>
-    <li><a class="linkedin" href="https://www.linkedin.com/in/sotlucas" target="_blank"><i class="fab fa-linkedin-in fa-fw fa-lg"></i></a></li>
-    <li><a class="email" href="mailto:lucasnsotelog@gmail.com" target="_blank"><i class="fas fa-at fa-fw fa-lg"></i></a></li>
-  </ul>
   <div class="container">
     <div id="home" class="section">
       <div class="info">
         <span>Hi, I'm <a class="title" href="#">Lucas Sotelo</a>!</span>
       </div>
+      <ul class="socialnav">
+        <li><a class="codepen" href="https://www.codepen.io/sotlucas" target="_blank"><i class="fab fa-codepen fa-fw fa-lg"></i></a></li>
+        <li><a class="github" href="https://www.github.com/sotlucas" target="_blank"><i class="fab fa-github fa-fw fa-lg"></i></a></li>
+        <li><a class="linkedin" href="https://www.linkedin.com/in/sotlucas" target="_blank"><i class="fab fa-linkedin-in fa-fw fa-lg"></i></a></li>
+        <li><a class="email" href="mailto:lucasnsotelog@gmail.com" target="_blank"><i class="fas fa-at fa-fw fa-lg"></i></a></li>
+      </ul>
     </div>
-    <div id="mid" class="section"></div>
+    <div class="separator"></div>
     <div id="about" class="section">
-      <div class="titulo">About.</div>
-      <div class="coming-soon">coming soon</div>
+      <div class="info">
+        <span>What I know</span>
+        <ul class="skills">
+          <li><a href="#about" data-tooltip="HTML5" data-tooltip-location="bottom"><i class="fab fa-fw fa-html5"></i></a></li>
+          <li><a href="#about" data-tooltip="CSS3" data-tooltip-location="bottom"><i class="fab fa-fw fa-css3-alt"></i></a></li>
+          <li><a href="#about" data-tooltip="JavaScript" data-tooltip-location="bottom"><i class="fab fa-fw fa-js"></i></a></li>
+          <li><a href="#about" data-tooltip="NodeJS" data-tooltip-location="bottom"><i class="fab fa-fw fa-node-js"></i></a></li>
+          <li><a href="#about" data-tooltip="Angular" data-tooltip-location="bottom"><i class="fab fa-fw fa-angular"></i></a></li>
+        </ul>
+      </div>
     </div>
     <div id="projects" class="section">
-    <div class="titulo">Projects.</div>
-    <div class="coming-soon">coming soon</div>
-  </div>
+      <div class="titulo">Projects.</div>
+      <div class="coming-soon">coming soon</div>
+    </div>
   </div>
   <script
   src="http://code.jquery.com/jquery-3.3.1.min.js"

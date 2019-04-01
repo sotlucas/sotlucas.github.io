@@ -14,13 +14,10 @@ html, body {
 .container {
   width: 100%;
   height: 100%;
-  display: flex;
-  //overflow-x: hidden;
 }
 .section {
 	width: 100%;
   height: 100%;
-  flex-shrink: 0;
   z-index: 0;
   transform: translateX(0);
   transition: transform 0.6s ease-in-out;
@@ -47,10 +44,8 @@ html, body {
 }
 
 /*/ SECTIONS /*/
-#about {
-	background: green;
-}
 
+/* HOME */
 @keyframes header {
   0% {
     transform: translateY(-20%);
@@ -87,22 +82,139 @@ html, body {
   text-decoration: underline;
 }
 
-.titulo {
-  font-family: 'Poppins', sans;
-  font-size: 80px;
+/* ABOUT*/
+#about {
+  background: #151515;
+  color: #FFF;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+#about .info {
+  text-align: center;
+  font-size: 34px;
+  font-family: 'Poppins', sans-serif;
+}
+#about .skills {
+  list-style: none;
+  margin: 20px 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+#about .skills a {
+  color: #FFF;
+  font-size: 40px;
+  margin-left: 10px;
+}
+#about .skills li a i {
+  transition: all .3s;
 }
 
-.titulo::before {
-  content: '';
-  width: 100px;
+.fa-html5:hover {
+  color: #ec6231;
+}
+.fa-css3-alt:hover {
+  color: #3B5998;
+}
+.fa-js:hover {
+  color: #f0db4f;
+}
+.fa-node-js:hover {
+  color: #3C873A;
+}
+.fa-angular:hover {
+  color: #b52e31;
+}
+
+/* tooltip */
+[data-tooltip] {
+  position: relative;
+  z-index: 10;
+}
+[data-tooltip]:before,
+[data-tooltip]:after {
+  position: absolute;
+  visibility: hidden;
+  opacity: 0;
+  left: 50%;
+  bottom: calc(100% + 5px);
+  pointer-events: none;
+  transition: 0.2s;
+  will-change: transform;
+}
+[data-tooltip]:before {
+  content: attr(data-tooltip);
+  padding: 10px 18px;
+  min-width: 50px;
+  max-width: 300px;
+  width: max-content;
+  width: -moz-max-content;
+  border-radius: 6px;
+  font-size: 14px;
+  background-color: rgba(59, 72, 80, 0.9);
+  background-image: linear-gradient(30deg,
+    rgba(59, 72, 80, 0.44),
+    rgba(59, 68, 75, 0.44),
+    rgba(60, 82, 88, 0.44));
+  box-shadow: 0px 0px 24px rgba(0, 0, 0, 0.2);
+  color: #fff;
+  text-align: center;
+  white-space: pre-wrap;
+  transform: translate(-50%, -5px) scale(0.5);
+}
+[data-tooltip]:after {
+  content: " ";
+  border-style: solid;
+  border-width: 5px 5px 0px 5px;
+  border-color: rgba(55, 64, 70, 0.9) transparent transparent transparent;
+  transition-duration: 0s; /* If the mouse leaves the element,
+                              the transition effects for the
+                              tooltip arrow are "turned off" */
+  transform-origin: top;   /* Orientation setting for the
+                              slide-down effect */
+  transform: translateX(-50%) scaleY(0);
+}
+[data-tooltip]:hover:before,
+[data-tooltip]:hover:after {
+  visibility: visible;
+  opacity: 1;
+}
+[data-tooltip]:hover:before {
+  transition-delay: 0.3s;
+  transform: translate(-50%, -5px) scale(1);
+}
+[data-tooltip]:hover:after {
+  transition-delay: 0.5s; /* Starting after the grow effect */
+  transition-duration: 0.2s;
+  transform: translateX(-50%) scaleY(1);
+}
+[data-tooltip-location="bottom"]:before,
+[data-tooltip-location="bottom"]:after {
+  top: calc(100% + 5px);
+  bottom: auto;
+}
+[data-tooltip-location="bottom"]:before {
+  transform: translate(-50%, 5px) scale(0.5);
+}
+[data-tooltip-location="bottom"]:hover:before {
+  transform: translate(-50%, 5px) scale(1);
+}
+[data-tooltip-location="bottom"]:after {
+  border-width: 0px 5px 5px 5px;
+  border-color: transparent transparent rgba(55, 64, 70, 0.9) transparent;
+  transform-origin: bottom;
+}
+
+.separator {
+  width: 100%;
   height: 100px;
-  background: #fff;
+  left: 0px;
+  background: linear-gradient(to right bottom, #FFF 49%, #151515 50%),    linear-gradient(-50deg, #ffffff 16px, #000 0);
 }
 
-#about .titulo {
-  color: #E8C547;
-  border-bottom: 5px #E8C547 solid;
-}
+
 
 #projects .titulo {
   color: #5C80BC;
@@ -112,7 +224,7 @@ html, body {
 /*/ SOCIAL NAV /*/
 .socialnav {
   position: fixed;
-  bottom: 20px;
+  bottom: 40px;
   left: 50px;
   z-index: 2;
   margin: 0;
@@ -130,18 +242,6 @@ html, body {
   text-decoration: none;
 }
 
-.facebook:hover {
-  color: #3B5998;
-}
-.twitter:hover {
-  color: #1DA1F2;
-}
-.instagram:hover {
-  color: #C32AA3;
-}
-.youtube:hover {
-  color: #FF0000;
-}
 .codepen:hover {
   color: #495057;
 }
@@ -153,20 +253,6 @@ html, body {
 }
 .email:hover {
   color: #AE3EC9;
-}
-
-/* MAGIC */
-.slideswitch {
-  display: none;
-}
-.slideswitch[id="home"]:target ~ .container .section {
-  transform: translateX(0);
-}
-.slideswitch[id="about"]:target ~ .container .section {
-  transform: translateX(-200%);
-}
-.slideswitch[id="projects"]:target ~ .container .section {
-  transform: translateX(-300%);
 }
 
 .menu-icon {
