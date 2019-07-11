@@ -6,7 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="stylesheet" type="text/css" href="styles.css">
   <link href="https://fonts.googleapis.com/css?family=Concert+One" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css?family=Poppins:700" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css?family=Poppins:400,700" rel="stylesheet">
   <link href="https://use.fontawesome.com/releases/v5.0.6/css/all.css" rel="stylesheet">
   <link rel=icon href="favicon.png">
   <script type="text/javascript" async src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.5/latest.js?config=TeX-MML-AM_CHTML" async>
@@ -27,30 +27,61 @@
         <span>Hi, I'm <a class="title" href="#">Lucas Sotelo</a>!</span>
       </div>
       <ul class="socialnav">
+        <li><a class="resume-full" href="#" target="_blank"><i class="far fa-file-pdf"></i> Résumé</a></li>
+        <li><a class="resume-small" href="#" target="_blank"><i class="far fa-file-pdf"></i></a></li>
         <li><a class="codepen" href="https://www.codepen.io/sotlucas" target="_blank"><i class="fab fa-codepen fa-fw fa-lg"></i></a></li>
         <li><a class="github" href="https://www.github.com/sotlucas" target="_blank"><i class="fab fa-github fa-fw fa-lg"></i></a></li>
         <li><a class="linkedin" href="https://www.linkedin.com/in/sotlucas" target="_blank"><i class="fab fa-linkedin-in fa-fw fa-lg"></i></a></li>
         <li><a class="email" href="mailto:lucasnsotelog@gmail.com" target="_blank"><i class="fas fa-at fa-fw fa-lg"></i></a></li>
       </ul>
     </div>
+
     <div class="separator"></div>
+
     <div id="about" class="section">
       <div class="info">
         <span>What I know</span>
         <ul class="skills">
-          <li><a href="#about" data-tooltip="HTML5" data-tooltip-location="bottom"><i class="fab fa-fw fa-html5"></i></a></li>
-          <li><a href="#about" data-tooltip="CSS3" data-tooltip-location="bottom"><i class="fab fa-fw fa-css3-alt"></i></a></li>
-          <li><a href="#about" data-tooltip="JavaScript" data-tooltip-location="bottom"><i class="fab fa-fw fa-js"></i></a></li>
-          <li><a href="#about" data-tooltip="NodeJS" data-tooltip-location="bottom"><i class="fab fa-fw fa-node-js"></i></a></li>
-          <li><a href="#about" data-tooltip="Angular" data-tooltip-location="bottom"><i class="fab fa-fw fa-angular"></i></a></li>
+          <li><a data-tooltip="HTML5" data-tooltip-location="bottom"><i class="fab fa-fw fa-html5"></i></a></li>
+          <li><a data-tooltip="CSS3" data-tooltip-location="bottom"><i class="fab fa-fw fa-css3-alt"></i></a></li>
+          <li><a data-tooltip="JavaScript" data-tooltip-location="bottom"><i class="fab fa-fw fa-js"></i></a></li>
+          <li><a data-tooltip="NodeJS" data-tooltip-location="bottom"><i class="fab fa-fw fa-node-js"></i></a></li>
+          <li><a data-tooltip="Python" data-tooltip-location="bottom"><i class="fab fa-fw fa-python"></i></a></li>
+          <li><a data-tooltip="Java" data-tooltip-location="bottom"><i class="fab fa-fw fa-java"></i></a></li>
         </ul>
       </div>
     </div>
+
     <div id="projects" class="section">
-      <div class="titulo">Projects.</div>
-      <div class="coming-soon">coming soon</div>
+      <span>What I did</span>
+      <div class="project-container">
+        <div class="project">
+          <img src="localbooks.png" alt="Boolshelf">
+          <div class="info">
+            <div class="title">Bookstore</div>
+            <div class="desc">A simple online store site to buy books. Built to practice node and shopping cart basics.</div>
+            <ul class="tools">
+              <li><i class="fab fa-html5"></i></li>
+              <li><i class="fab fa-css3-alt"></i></li>
+              <li><i class="fab fa-node-js"></i></li>
+            </ul>
+
+            <div class="buttons">
+              <a href="https://bookstore-practice.herokuapp.com" target="_blank" class="live"><i class="fas fa-external-link-alt"></i> Live</a>
+              <a href="https://github.com/sotlucas/bookstore" target="_blank" class="source"><i class="fab fa-github"></i> Source</a>
+            </div>
+
+          </div>
+        </div>
+      </div>
     </div>
+
+    <div id="footer">
+      <span>© 2019</span>
+    </div>
+
   </div>
+
   <script
   src="http://code.jquery.com/jquery-3.3.1.min.js"
   integrity="sha256-FgpCb/KJQlLNfOu91ta32o/NMZxltwRo8QtmkMRdAu8="
