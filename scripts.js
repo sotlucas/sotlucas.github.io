@@ -12,7 +12,7 @@ $(window).scroll(function () {
 	var menu = document.querySelector('.menu a');
 	var home = document.querySelector('#home');
 	var x = window.matchMedia("(max-width: 700px)");
-	console.log(!(x.matches));
+
 	if (doCollide(menu, home))
 		$('.menu a').css('color', '#151515');
 	else if (!(x.matches))
