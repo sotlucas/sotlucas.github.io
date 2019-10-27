@@ -514,7 +514,7 @@ html, body {
     color: #151515;
     font-size: 0.875rem;
     line-height: 1.5;
-    margin-bottom: 1.25rem;
+    margin-bottom: 1rem;
     font-weight: 400;
 }
 
@@ -532,4 +532,21 @@ html, body {
 .card-content .buttons a:hover {
   color: #151515;
   background: none;
+}
+
+.card-content .tools {
+  color: #151515;
+  list-style: none;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 1rem;
+}
+.card-content .tools li {
+  margin-right: 10px;
+  font-size: 25px;
+}
+.card-content .tools li > * {
+  cursor: pointer;
+  transition: all .3s;
 }
