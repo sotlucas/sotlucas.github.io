@@ -1,0 +1,7 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+    @apply /* antialiased */ py-12 sm:py-24 md:py-32 text-neutral-700;
+}
