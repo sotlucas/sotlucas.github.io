@@ -38,7 +38,7 @@
 		</div>
 
 		<!-- Description -->
-		{project.description}
+		{@html project.description}
 
 		<!-- Links -->
 		<div class="flex flex-wrap mt-2">
