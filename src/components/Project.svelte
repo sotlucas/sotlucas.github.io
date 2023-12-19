@@ -62,11 +62,13 @@
 	<div class="col-span-3 md:col-span-1">
 		{#if project.image}
 			<div class="flex justify-center">
-				<img
-					src={`/images/${project.image}`}
-					alt={project.title}
-					class="w-50% h-50% object-cover rounded-lg"
-				/>
+				<a rel="external" href={`/images/${project.image}`}>
+					<img
+						src={`/images/${project.image}`}
+						alt="{project.title} preview image"
+						class="w-50% h-50% object-cover rounded-lg"
+					/>
+				</a>
 			</div>
 		{/if}
 	</div>

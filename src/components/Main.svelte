@@ -39,6 +39,7 @@
 			date: '2022-07-01',
 			description:
 				'University project that consists of a BitTorrent client & tracker implementation in Rust.',
+			image: 'dtorrent.png',
 			links: [
 				{
 					name: 'Repo',
