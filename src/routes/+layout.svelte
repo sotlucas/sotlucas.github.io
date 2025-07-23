@@ -4,8 +4,9 @@
 	import Footer from '../components/Footer.svelte';
 </script>
 
-<!-- Google tag (gtag.js) -->
 <svelte:head>
+	<!-- Google tag (gtag.js) -->
+	<!-- Google tag (gtag.js) -->
 	<script async src="https://www.googletagmanager.com/gtag/js?id=G-XVCQ3XQLLQ"></script>
 	<script>
 		window.dataLayer = window.dataLayer || [];
@@ -15,6 +16,14 @@
 		gtag('js', new Date());
 		gtag('config', 'G-XVCQ3XQLLQ');
 	</script>
+
+	<!-- Google Ad Sense -->
+	<!-- Google Ad Sense -->
+	<script
+		async
+		src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1653150562949907"
+		crossorigin="anonymous"
+	></script>
 </svelte:head>
 
 <Header />
