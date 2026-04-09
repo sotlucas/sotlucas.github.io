@@ -95,7 +95,24 @@
 	}
 </script>
 
-<h2 class="text-3xl font-bold text-black mb-4 flex flex-col items-center justify-center mt-20">
+<section class="mt-10 mb-14 sm:mt-12">
+	<div class="mx-auto max-w-[1152px] px-4 sm:px-6">
+		<div class="max-w-5xl space-y-6 text-base leading-8 text-neutral-800 sm:text-lg sm:leading-9">
+			<p>
+				Hi there! I'm Lucas, welcome to my corner of the web! I write code most days, but when I'm
+				not I like to listen to new (sometimes weird) music genres, play (or try to...) some
+				instruments and go deep into random rabbit holes.
+			</p>
+			<p>
+				Calisthenics is my go to for moving my body. I also enjoy some reading of science fiction
+				and biographies/business history books (any recommendation is welcome!).
+			</p>
+			<p>Here is where I'll put projects and things I'm up to right now, enjoy! :)</p>
+		</div>
+	</div>
+</section>
+
+<h2 class="text-3xl font-bold text-black mb-4 flex flex-col items-center justify-center">
 	Projects
 </h2>
 
