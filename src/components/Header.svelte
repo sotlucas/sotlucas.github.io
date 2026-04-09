@@ -1,6 +1,6 @@
 <header class="flex flex-col items-center justify-center">
 	<h1 class="text-5xl font-bold mb-3">Lucas Sotelo</h1>
-	<p class="text-xl text-black font-light">Software Developer</p>
+	<p class="text-xl text-black font-light">Software Engineer</p>
 
 	<div class="flex flex-wrap mt-10">
 		<a

@@ -75,13 +75,60 @@
 	];
 
 	projects.sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime());
+
+	const allTags = [...new Set(projects.flatMap((project) => project.tags))].sort((a, b) =>
+		a.localeCompare(b)
+	);
+
+	let selectedTag: string | null = null;
+
+	$: filteredProjects = projects.filter((project) => {
+		if (selectedTag === null) {
+			return true;
+		}
+
+		return project.tags.includes(selectedTag);
+	});
+
+	function toggleTag(tag: string): void {
+		selectedTag = selectedTag === tag ? null : tag;
+	}
 </script>
 
 <h2 class="text-3xl font-bold text-black mb-4 flex flex-col items-center justify-center mt-20">
 	Projects
 </h2>
 
-{#each projects as project}
+<div class="mx-auto max-w-[1152px] px-4 sm:px-6">
+	<div class="flex flex-wrap items-center justify-center gap-2 py-2">
+		<button
+			type="button"
+			on:click={() => (selectedTag = null)}
+			class={`rounded-full border px-3 py-1 text-sm font-medium transition-colors ${
+				selectedTag === null
+					? 'border-black bg-black text-white'
+					: 'border-neutral-300 bg-white text-neutral-700 hover:border-neutral-400 hover:text-black'
+			}`}
+		>
+			All
+		</button>
+		{#each allTags as tag}
+			<button
+				type="button"
+				on:click={() => toggleTag(tag)}
+				class={`rounded-full border px-3 py-1 text-sm font-medium transition-colors ${
+					selectedTag === tag
+						? 'border-black bg-black text-white'
+						: 'border-neutral-300 bg-white text-neutral-700 hover:border-neutral-400 hover:text-black'
+				}`}
+			>
+				{tag}
+			</button>
+		{/each}
+	</div>
+</div>
+
+{#each filteredProjects as project}
 	<section class="py-10">
 		<div class="mx-auto max-w-[1152px] px-4 sm:px-6">
 			<Project {project} />

@@ -4,7 +4,7 @@
 
 <svelte:head>
 	<title>Lucas Sotelo</title>
-	<meta name="description" content="Software Developer" />
+	<meta name="description" content="Software Engineer" />
 </svelte:head>
 
 <Main />
