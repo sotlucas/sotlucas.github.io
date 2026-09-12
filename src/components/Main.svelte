@@ -99,15 +99,15 @@
 	<div class="mx-auto max-w-[1152px] px-4 sm:px-6">
 		<div class="max-w-5xl space-y-6 text-base leading-8 text-neutral-800 sm:text-lg sm:leading-9">
 			<p>
-				Hi there! I'm Lucas, welcome to my corner of the web! I write code most days, but when I'm
-				not I like to listen to new (sometimes weird) music genres, play (or try to...) some
-				instruments and go deep into random rabbit holes.
+				Hi, I'm Lucas. This is my little corner of the internet, where I share things I'm working on, learning or simply curious about.
 			</p>
 			<p>
-				Calisthenics is my go to for moving my body. I also enjoy some reading of science fiction
-				and biographies/business history books (any recommendation is welcome!).
+				I spend most of my days writing code. Outside of that, I enjoy discovering new music, playing a few instruments and going down random rabbit holes.
 			</p>
-			<p>Here is where I'll put projects and things I'm up to right now, enjoy! :)</p>
+			<p>
+				I do calisthenics to stay active and I enjoy reading science fiction, biographies and books about business history. I'm always happy to hear recommendations!
+			</p>
+			<p>Here you'll find some of my projects and other things I've been up to. Enjoy! :)</p>
 		</div>
 	</div>
 </section>
