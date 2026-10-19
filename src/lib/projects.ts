@@ -62,10 +62,7 @@ export const earlierProjects: Project[] = [
 		title: 'Bookstore',
 		date: '2019-04-01',
 		description: 'An online bookstore built with the MERN stack, minus the React.',
-		links: [
-			{ name: 'Code', url: 'https://github.com/sotlucas/bookstore' },
-			{ name: 'Demo', url: 'https://bookstore-practice.herokuapp.com/' }
-		],
+		links: [{ name: 'Code', url: 'https://github.com/sotlucas/bookstore' }],
 		tags: ['JavaScript', 'MongoDB', 'Express', 'Node']
 	}
 ];
