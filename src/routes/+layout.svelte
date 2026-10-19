@@ -2,6 +2,7 @@
 	import '../app.css';
 	import Header from '../components/Header.svelte';
 	import Footer from '../components/Footer.svelte';
+	import Background from '../components/Background.svelte';
 </script>
 
 <svelte:head>
@@ -25,6 +26,8 @@
 		crossorigin="anonymous"
 	></script>
 </svelte:head>
+
+<Background />
 
 <div class="mx-auto max-w-3xl px-5 sm:px-6">
 	<Header />
