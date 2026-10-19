@@ -15,9 +15,22 @@
 
 	<div class="mt-8 space-y-4 text-base leading-7 text-neutral-700 sm:text-lg sm:leading-8">
 		<p>
-			I've spent the last seven years building backend and full stack products, mostly with Java,
-			Spring Boot and event-driven architectures, with a focus on search and applied AI. I like
-			owning a feature from design to measurable impact.
+			I'm a software engineer, graduated from <a
+				href="https://www.fi.uba.ar/"
+				target="_blank"
+				rel="noopener noreferrer"
+				class="underline decoration-neutral-300 underline-offset-4 transition-colors hover:decoration-neutral-900"
+				>UBA</a
+			>. For the last seven years I've been building backend and full stack products, mostly with
+			Java, Spring Boot and event-driven architectures, with a focus on search and applied AI. I
+			like owning a feature from design to measurable impact. Currently at
+			<a
+				href="https://www.jobint.com/"
+				target="_blank"
+				rel="noopener noreferrer"
+				class="underline decoration-neutral-300 underline-offset-4 transition-colors hover:decoration-neutral-900"
+				>Jobint</a
+			>.
 		</p>
 		<p>
 			Outside of work I explore new music, play a few instruments, do calisthenics and read science
