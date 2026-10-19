@@ -3,5 +3,9 @@
 @tailwind utilities;
 
 body {
-    @apply /* antialiased */ py-12 sm:py-24 md:py-32 text-neutral-700;
+	@apply bg-white py-12 text-neutral-700 antialiased sm:py-20;
+}
+
+:focus-visible {
+	@apply outline outline-2 outline-offset-2 outline-neutral-900;
 }

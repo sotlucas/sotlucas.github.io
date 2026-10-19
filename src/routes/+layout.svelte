@@ -26,8 +26,10 @@
 	></script>
 </svelte:head>
 
-<Header />
-<main>
-	<slot />
-</main>
-<Footer />
+<div class="mx-auto max-w-3xl px-5 sm:px-6">
+	<Header />
+	<main>
+		<slot />
+	</main>
+	<Footer />
+</div>

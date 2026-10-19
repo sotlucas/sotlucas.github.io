@@ -3,8 +3,13 @@
 </script>
 
 <svelte:head>
-	<title>Lucas Sotelo</title>
-	<meta name="description" content="Software Engineer" />
+	<title>Lucas Sotelo · Senior Software Engineer</title>
+	<meta
+		name="description"
+		content="Senior Software Engineer with 7 years of experience in backend, full stack and applied AI."
+	/>
+	<meta property="og:title" content="Lucas Sotelo · Senior Software Engineer" />
+	<meta property="og:type" content="website" />
 </svelte:head>
 
 <Main />

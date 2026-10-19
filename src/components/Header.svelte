@@ -1,31 +1,40 @@
-<header class="flex flex-col items-center justify-center">
-	<h1 class="text-5xl font-bold mb-3">Lucas Sotelo</h1>
-	<p class="text-xl text-black font-light">Software Engineer</p>
+<script lang="ts">
+	import { base } from '$app/paths';
 
-	<div class="flex flex-wrap mt-10">
-		<a
-			href="https://www.github.com/sotlucas"
-			target="_blank"
-			rel="noopener noreferrer"
-			class="text-2xl font-bold text-neutral-500 hover:text-neutral-600 mr-4"
-		>
-			<i class="fab fa-github" />
-		</a>
-		<a
-			href="https://www.linkedin.com/in/sotlucas/"
-			target="_blank"
-			rel="noopener noreferrer"
-			class="text-2xl font-bold text-neutral-500 hover:text-neutral-600 mr-4"
-		>
-			<i class="fab fa-linkedin" />
-		</a>
-		<a
-			href="mailto:lucasnsotelog@gmail.com"
-			target="_blank"
-			rel="noopener noreferrer"
-			class="text-2xl font-bold text-neutral-500 hover:text-neutral-600 mr-4"
-		>
-			<i class="fas fa-envelope" />
-		</a>
+	const links = [
+		{ name: 'GitHub', url: 'https://github.com/sotlucas' },
+		{ name: 'LinkedIn', url: 'https://www.linkedin.com/in/sotlucas/' },
+		{ name: 'Email', url: 'mailto:lucasnsotelog@gmail.com' },
+		{ name: 'CV', url: `${base}/Lucas_Sotelo_EN.pdf` }
+	];
+</script>
+
+<header>
+	<h1 class="text-4xl font-semibold tracking-tight text-neutral-900 sm:text-5xl">Lucas Sotelo</h1>
+	<p class="mt-2 text-lg text-neutral-500">Senior Software Engineer · Buenos Aires</p>
+
+	<div class="mt-8 space-y-4 text-base leading-7 text-neutral-700 sm:text-lg sm:leading-8">
+		<p>
+			I've spent the last seven years building backend and full stack products, mostly with Java,
+			Spring Boot and event-driven architectures, with a focus on search and applied AI. I like
+			owning a feature from design to measurable impact.
+		</p>
+		<p>
+			Outside of work I explore new music, play a few instruments, do calisthenics and read science
+			fiction and business history.
+		</p>
 	</div>
+
+	<nav class="mt-6 flex flex-wrap gap-x-5 gap-y-2 text-base" aria-label="Contact">
+		{#each links as link}
+			<a
+				href={link.url}
+				target={link.url.startsWith('http') ? '_blank' : undefined}
+				rel="noopener noreferrer"
+				class="font-medium text-neutral-900 underline decoration-neutral-300 underline-offset-4 transition-colors hover:decoration-neutral-900"
+			>
+				{link.name}
+			</a>
+		{/each}
+	</nav>
 </header>
