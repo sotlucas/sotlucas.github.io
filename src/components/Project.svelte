@@ -4,6 +4,13 @@
 	import type { Project } from '$lib/projects';
 
 	export let project: Project;
+
+	let dialog: HTMLDialogElement;
+
+	// Clicks on the backdrop target the dialog itself, not its content.
+	const closeOnBackdrop = (event: MouseEvent) => {
+		if (event.target === dialog) dialog.close();
+	};
 </script>
 
 <article class="grid grid-cols-3 gap-4 md:gap-8">
@@ -41,13 +48,57 @@
 
 	{#if project.image}
 		<div class="col-span-3 md:col-span-1">
-			<a rel="external" href={`${base}/images/${project.image}`}>
+			<button
+				type="button"
+				on:click={() => dialog.showModal()}
+				class="block w-full cursor-zoom-in"
+				aria-label="Enlarge {project.title} preview"
+			>
 				<img
 					src={`${base}/images/${project.image}`}
 					alt="{project.title} preview"
 					class="w-full rounded-lg border border-neutral-200 object-cover"
 				/>
-			</a>
+			</button>
+			<!-- svelte-ignore a11y-click-events-have-key-events a11y-no-noninteractive-element-interactions -->
+			<dialog
+				bind:this={dialog}
+				on:click={closeOnBackdrop}
+				class="m-auto max-h-[90vh] max-w-[90vw] cursor-zoom-out rounded-lg bg-transparent p-0 backdrop:bg-black/70 backdrop:backdrop-blur-sm"
+			>
+				<button type="button" on:click={() => dialog.close()} class="block cursor-zoom-out">
+					<img
+						src={`${base}/images/${project.image}`}
+						alt="{project.title} preview, enlarged"
+						class="max-h-[90vh] max-w-[90vw] rounded-lg object-contain"
+					/>
+				</button>
+			</dialog>
 		</div>
 	{/if}
 </article>
+
+<style>
+	@media (prefers-reduced-motion: no-preference) {
+		dialog[open] {
+			animation: zoom-in 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+		}
+
+		dialog[open]::backdrop {
+			animation: fade-in 0.25s ease-out;
+		}
+	}
+
+	@keyframes zoom-in {
+		from {
+			opacity: 0;
+			transform: scale(0.94) translateY(8px);
+		}
+	}
+
+	@keyframes fade-in {
+		from {
+			opacity: 0;
+		}
+	}
+</style>
