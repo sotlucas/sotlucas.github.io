@@ -30,8 +30,8 @@
 				class="underline decoration-neutral-300 dark:decoration-neutral-600 underline-offset-4 transition-colors hover:decoration-neutral-900 dark:hover:decoration-neutral-100"
 				>UBA</a
 			>. For the last seven years I've been building backend and full stack products, mostly with
-			Java, Spring Boot and event-driven architectures, with a focus on search and applied AI. I
-			like owning a feature from design to measurable impact. Currently at
+			Java, Spring Boot and React, with a focus on microservices and distributed systems, plus
+			search and applied AI. I like owning a feature from design to measurable impact. Currently at
 			<a
 				href="https://www.jobint.com/"
 				target="_blank"
