@@ -1,12 +1,39 @@
 <script lang="ts">
 	import '../app.css';
+	import { onMount } from 'svelte';
 	import Header from '../components/Header.svelte';
 	import Footer from '../components/Footer.svelte';
 	import Background from '../components/Background.svelte';
 	import ThemeToggle from '../components/ThemeToggle.svelte';
+
+	// Sections below the fold start hidden and fade in as they scroll into view. The ones already
+	// visible on load keep the CSS fade-up from app.css.
+	onMount(() => {
+		if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+		const observer = new IntersectionObserver(
+			(entries) => {
+				for (const entry of entries) {
+					if (!entry.isIntersecting) continue;
+					entry.target.classList.add('reveal-visible');
+					observer.unobserve(entry.target);
+				}
+			},
+			{ threshold: 0.1 }
+		);
+
+		document.querySelectorAll('main > section').forEach((section) => {
+			if (section.getBoundingClientRect().top < window.innerHeight) return;
+			section.classList.add('reveal');
+			observer.observe(section);
+		});
+
+		return () => observer.disconnect();
+	});
 </script>
 
 <svelte:head>
+	<!-- Google tag (gtag.js) -->
 	<!-- Google tag (gtag.js) -->
 	<!-- Google tag (gtag.js) -->
 	<!-- Google tag (gtag.js) -->
@@ -21,6 +48,7 @@
 		gtag('config', 'G-XVCQ3XQLLQ');
 	</script>
 
+	<!-- Google Ad Sense -->
 	<!-- Google Ad Sense -->
 	<!-- Google Ad Sense -->
 	<!-- Google Ad Sense -->
