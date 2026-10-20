@@ -3,6 +3,9 @@ name: Deploy to GitHub Pages
 on:
   push:
     branches: 'main'
+  # Daily rebuild so the Goodreads "currently reading" list stays fresh.
+  schedule:
+    - cron: '0 12 * * *'
 
 jobs:
   build_site:

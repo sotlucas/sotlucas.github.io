@@ -1,5 +1,9 @@
 <script lang="ts">
 	import Main from '../components/Main.svelte';
+	import Reading from '../components/Reading.svelte';
+	import type { PageData } from './$types';
+
+	export let data: PageData;
 </script>
 
 <svelte:head>
@@ -13,3 +17,4 @@
 </svelte:head>
 
 <Main />
+<Reading books={data.books} />
