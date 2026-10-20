@@ -10,16 +10,24 @@
 </script>
 
 <header>
-	<h1 class="text-4xl font-semibold tracking-tight text-neutral-900 sm:text-5xl">Lucas Sotelo</h1>
-	<p class="mt-2 text-lg text-neutral-500">Senior Software Engineer · Buenos Aires</p>
+	<h1
+		class="text-4xl font-semibold tracking-tight text-neutral-900 dark:text-neutral-100 sm:text-5xl"
+	>
+		Lucas Sotelo
+	</h1>
+	<p class="mt-2 text-lg text-neutral-500 dark:text-neutral-400">
+		Senior Software Engineer · Buenos Aires
+	</p>
 
-	<div class="mt-8 space-y-4 text-base leading-7 text-neutral-700 sm:text-lg sm:leading-8">
+	<div
+		class="mt-8 space-y-4 text-base leading-7 text-neutral-700 dark:text-neutral-300 sm:text-lg sm:leading-8"
+	>
 		<p>
 			I'm a software engineer, graduated from <a
 				href="https://www.fi.uba.ar/"
 				target="_blank"
 				rel="noopener noreferrer"
-				class="underline decoration-neutral-300 underline-offset-4 transition-colors hover:decoration-neutral-900"
+				class="underline decoration-neutral-300 dark:decoration-neutral-600 underline-offset-4 transition-colors hover:decoration-neutral-900 dark:hover:decoration-neutral-100"
 				>UBA</a
 			>. For the last seven years I've been building backend and full stack products, mostly with
 			Java, Spring Boot and event-driven architectures, with a focus on search and applied AI. I
@@ -28,7 +36,7 @@
 				href="https://www.jobint.com/"
 				target="_blank"
 				rel="noopener noreferrer"
-				class="underline decoration-neutral-300 underline-offset-4 transition-colors hover:decoration-neutral-900"
+				class="underline decoration-neutral-300 dark:decoration-neutral-600 underline-offset-4 transition-colors hover:decoration-neutral-900 dark:hover:decoration-neutral-100"
 				>Jobint</a
 			>.
 		</p>
@@ -44,7 +52,7 @@
 				href={link.url}
 				target={link.url.startsWith('http') ? '_blank' : undefined}
 				rel="noopener noreferrer"
-				class="font-medium text-neutral-900 underline decoration-neutral-300 underline-offset-4 transition-colors hover:decoration-neutral-900"
+				class="font-medium text-neutral-900 dark:text-neutral-100 underline decoration-neutral-300 dark:decoration-neutral-600 underline-offset-4 transition-colors hover:decoration-neutral-900 dark:hover:decoration-neutral-100"
 			>
 				{link.name}
 			</a>

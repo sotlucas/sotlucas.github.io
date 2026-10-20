@@ -44,6 +44,10 @@
 <div bind:this={el} class="background" aria-hidden="true" />
 
 <style>
+	:global(.dark) .background {
+		--dot: #737373;
+	}
+
 	.background {
 		position: fixed;
 		inset: 0;
@@ -51,8 +55,9 @@
 		pointer-events: none;
 		opacity: 0;
 		transition: opacity 0.6s ease;
-		background-image: radial-gradient(circle, #a3a3a3 1px, transparent 1px);
+		background-image: radial-gradient(circle, var(--dot) 1px, transparent 1px);
 		background-size: 24px 24px;
+		--dot: #a3a3a3;
 		-webkit-mask-image: radial-gradient(
 			circle 220px at var(--x, 50%) var(--y, 30%),
 			rgba(0, 0, 0, 0.55),

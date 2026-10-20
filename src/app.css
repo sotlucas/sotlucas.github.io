@@ -3,11 +3,11 @@
 @tailwind utilities;
 
 body {
-	@apply bg-white py-12 text-neutral-700 antialiased sm:py-20;
+	@apply bg-white py-12 text-neutral-700 dark:bg-neutral-950 dark:text-neutral-300 antialiased sm:py-20;
 }
 
 :focus-visible {
-	@apply outline outline-2 outline-offset-2 outline-neutral-900;
+	@apply outline outline-2 outline-offset-2 outline-neutral-900 dark:outline-neutral-100;
 }
 
 @keyframes fade-up {
