@@ -22,7 +22,7 @@ export const load: PageServerLoad = async ({ fetch }) => {
 			.map((item) => ({
 				title: field(item, 'title'),
 				author: field(item, 'author_name'),
-				url: field(item, 'link').split('?')[0],
+				url: `https://www.goodreads.com/book/show/${field(item, 'book_id')}`,
 				image: field(item, 'book_medium_image_url')
 			}))
 			.filter((book) => book.title);
