@@ -1,34 +1,48 @@
 import type { PageServerLoad } from './$types';
 
-const FEED_URL = 'https://www.goodreads.com/review/list_rss/77713733?shelf=currently-reading';
+// Goodreads' RSS feeds return 404, so the books are read from the public profile page.
+const PROFILE_URL = 'https://www.goodreads.com/user/show/77713733';
 
 export type Book = { title: string; author: string; url: string; image: string };
 
-const field = (item: string, tag: string) =>
-	item
-		.match(new RegExp(`<${tag}>(?:<!\\[CDATA\\[)?([\\s\\S]*?)(?:\\]\\]>)?</${tag}>`))?.[1]
-		.trim() ?? '';
+const entities: Record<string, string> = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'" };
+
+const decode = (text: string) =>
+	text.replace(/&(#\d+|amp|lt|gt|quot|apos);/g, (_, code: string) =>
+		code.startsWith('#') ? String.fromCodePoint(Number(code.slice(1))) : entities[code]
+	);
+
+const match = (html: string, pattern: RegExp) => decode(html.match(pattern)?.[1].trim() ?? '');
 
 // Runs at build time (prerender). If Goodreads is unreachable the section is simply omitted.
 export const load: PageServerLoad = async ({ fetch }) => {
+	let books: Book[] = [];
+
 	try {
-		const response = await fetch(FEED_URL);
-		if (!response.ok) return { books: [] as Book[] };
+		const response = await fetch(PROFILE_URL);
+		if (response.ok) {
+			const html = await response.text();
+			const section = html.split('id="currentlyReadingReviews"')[1]?.split('bigBox')[0] ?? '';
 
-		const xml = await response.text();
-		const books: Book[] = xml
-			.split('<item>')
-			.slice(1)
-			.map((item) => ({
-				title: field(item, 'title'),
-				author: field(item, 'author_name'),
-				url: `https://www.goodreads.com/book/show/${field(item, 'book_id')}`,
-				image: field(item, 'book_medium_image_url')
-			}))
-			.filter((book) => book.title);
-
-		return { books };
+			books = section
+				.split('class="Updates')
+				.slice(1)
+				.map((item) => {
+					const path = match(item, /class="bookTitle" href="([^"]+)"/);
+					return {
+						title: match(item, /class="bookTitle"[^>]*>([^<]+)</),
+						author: match(item, /class="authorName"[^>]*>([^<]+)</),
+						url: `https://www.goodreads.com${path}`,
+						image: match(item, /<img [^>]*src="([^"]+)"/)
+					};
+				})
+				.filter((book) => book.title);
+		}
 	} catch {
-		return { books: [] as Book[] };
+		// Keep the empty list.
 	}
+
+	if (!books.length) console.warn('Goodreads: no books found, "Currently reading" is hidden.');
+
+	return { books };
 };
